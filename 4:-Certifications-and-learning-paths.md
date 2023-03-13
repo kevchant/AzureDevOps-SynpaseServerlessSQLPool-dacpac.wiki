@@ -1,0 +1,3 @@
+To find out more about certifications for Azure Synapse Analytics you can read my post that covers '[recommended Azure Synapse Analytics certifications](https://www.kevinrchant.com/2023/01/05/recommended-azure-synapse-analytics-certifications/)'.
+
+You can find out more about certifications for Azure DevOps in my post about '[recommended Microsoft certifications for DevOps enthusiasts](https://www.kevinrchant.com/2023/01/16/recommended-microsoft-certifications-for-devops-enthusiasts/)'.
